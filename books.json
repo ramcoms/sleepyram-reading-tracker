@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-02T23:59:26.158919+00:00",
+  "updated": "2026-12-04T02:55:42.946005+00:00",
   "currently_reading": [
+    {
+      "id": 458947,
+      "title": "A Court of Wings and Ruin",
+      "author": "Sarah J. Maas",
+      "cover": "https://assets.hardcover.app/external_data/28473256/bd6c6d6b78cf3abefcd16ecc344bb27796dc9af6.jpeg",
+      "pages": 728,
+      "progress": 295,
+      "percentage": 41,
+      "rating": null,
+      "started_date": null,
+      "finished_date": null,
+      "status": "currently-reading"
+    },
     {
       "id": 887391,
       "title": "56",
@@ -11,19 +24,6 @@
       "percentage": 9,
       "rating": null,
       "started_date": "2026-11-28",
-      "finished_date": null,
-      "status": "currently-reading"
-    },
-    {
-      "id": 458947,
-      "title": "A Court of Wings and Ruin",
-      "author": "Sarah J. Maas",
-      "cover": "https://assets.hardcover.app/external_data/28473256/bd6c6d6b78cf3abefcd16ecc344bb27796dc9af6.jpeg",
-      "pages": 728,
-      "progress": 96,
-      "percentage": 13,
-      "rating": null,
-      "started_date": null,
       "finished_date": null,
       "status": "currently-reading"
     }
