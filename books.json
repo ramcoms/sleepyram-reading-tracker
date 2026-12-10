@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:25:20.928117+00:00",
+  "updated": "2026-12-10T16:31:33.987479+00:00",
   "currently_reading": [
     {
       "id": 458947,
@@ -29,6 +29,19 @@
     }
   ],
   "read": [
+    {
+      "id": 2974618,
+      "title": "Big Little Lies",
+      "author": "Liane Moriarty",
+      "cover": "https://assets.hardcover.app/edition/33315538/47010568ece76283e14e10404e6db97e98cb4263.jpeg",
+      "pages": 470,
+      "progress": 0,
+      "percentage": 0,
+      "rating": null,
+      "started_date": null,
+      "finished_date": "2024-06-06",
+      "status": "read"
+    },
     {
       "id": 445392,
       "title": "Simplify",
@@ -976,19 +989,6 @@
       "rating": null,
       "started_date": null,
       "finished_date": "2024-10-16",
-      "status": "read"
-    },
-    {
-      "id": 437781,
-      "title": "Big Little Lies",
-      "author": "Liane Moriarty",
-      "cover": "https://assets.hardcover.app/external_data/47702959/0c09b97c2a39f392a008c0673188178939c70dc1.jpeg",
-      "pages": 478,
-      "progress": 0,
-      "percentage": 0,
-      "rating": null,
-      "started_date": null,
-      "finished_date": "2024-06-06",
       "status": "read"
     },
     {
