@@ -1,21 +1,47 @@
 {
-  "updated": "2026-12-31T09:01:47.139620+00:00",
+  "updated": "2027-01-01T09:26:00.730181+00:00",
   "currently_reading": [
+    {
+      "id": 427473,
+      "title": "Red Rising",
+      "author": "Pierce Brown",
+      "cover": "https://assets.hardcover.app/editions/26096001/3897005112280259.jpg",
+      "pages": 382,
+      "progress": 0,
+      "percentage": 0,
+      "rating": null,
+      "started_date": "2027-01-01",
+      "finished_date": null,
+      "status": "currently-reading"
+    }
+  ],
+  "read": [
+    {
+      "id": 427953,
+      "title": "The 12 Week Year",
+      "author": "Michael Lennington, Brian P. Moran",
+      "cover": "https://assets.hardcover.app/edition/30400208/cd33a534-741d-4956-9aaf-844dfd738754.jpg",
+      "pages": 208,
+      "progress": 0,
+      "percentage": 0,
+      "rating": 5.0,
+      "started_date": null,
+      "finished_date": "2026-01-05",
+      "status": "read"
+    },
     {
       "id": 887391,
       "title": "56",
       "author": "Bob Ong",
       "cover": "https://assets.hardcover.app/external_data/60036089/bb166c99b8f91e08e78bce57b087cd5589e8e25d.jpeg",
       "pages": 300,
-      "progress": 110,
-      "percentage": 37,
+      "progress": 300,
+      "percentage": 100,
       "rating": null,
       "started_date": "2026-11-28",
-      "finished_date": null,
-      "status": "currently-reading"
-    }
-  ],
-  "read": [
+      "finished_date": "2026-12-31",
+      "status": "read"
+    },
     {
       "id": 458947,
       "title": "A Court of Wings and Ruin",
@@ -410,7 +436,7 @@
       "id": 369692,
       "title": "Mistborn: The Final Empire",
       "author": "Brandon Sanderson",
-      "cover": "https://assets.hardcover.app/edition/5195452/8c6af4492dd7ef9eed7c1e40abefc79f23df2d2f.jpeg",
+      "cover": "https://assets.hardcover.app/edition/5195452/3c00b29f621f63083a17483a1d499dcfdbc8103a.jpeg",
       "pages": 541,
       "progress": 0,
       "percentage": 0,
@@ -1171,19 +1197,6 @@
       "rating": 4.0,
       "started_date": null,
       "finished_date": "2023-07-05",
-      "status": "read"
-    },
-    {
-      "id": 427953,
-      "title": "The 12 Week Year",
-      "author": "Michael Lennington, Brian P. Moran",
-      "cover": "https://assets.hardcover.app/edition/30400208/cd33a534-741d-4956-9aaf-844dfd738754.jpg",
-      "pages": 208,
-      "progress": 0,
-      "percentage": 0,
-      "rating": 5.0,
-      "started_date": null,
-      "finished_date": "2026-01-05",
       "status": "read"
     }
   ]
